@@ -1,0 +1,153 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.421,
+      "end": 7.456,
+      "text": " And so, my fellow Americans, ask not what your country can do for you.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.421,
+          "end": 0.541,
+          "score": 0.646
+        },
+        {
+          "word": "so,",
+          "start": 0.642,
+          "end": 0.962,
+          "score": 0.94
+        },
+        {
+          "word": "my",
+          "start": 1.022,
+          "end": 1.243,
+          "score": 0.983
+        },
+        {
+          "word": "fellow",
+          "start": 1.323,
+          "end": 1.644,
+          "score": 0.961
+        },
+        {
+          "word": "Americans,",
+          "start": 1.704,
+          "end": 2.225,
+          "score": 0.89
+        },
+        {
+          "word": "ask",
+          "start": 3.548,
+          "end": 3.788,
+          "score": 0.83
+        },
+        {
+          "word": "not",
+          "start": 4.029,
+          "end": 4.349,
+          "score": 0.897
+        },
+        {
+          "word": "what",
+          "start": 5.412,
+          "end": 5.612,
+          "score": 0.861
+        },
+        {
+          "word": "your",
+          "start": 5.652,
+          "end": 5.852,
+          "score": 0.8
+        },
+        {
+          "word": "country",
+          "start": 5.953,
+          "end": 6.414,
+          "score": 0.858
+        },
+        {
+          "word": "can",
+          "start": 6.494,
+          "end": 6.674,
+          "score": 0.921
+        },
+        {
+          "word": "do",
+          "start": 6.694,
+          "end": 6.895,
+          "score": 0.867
+        },
+        {
+          "word": "for",
+          "start": 6.975,
+          "end": 7.115,
+          "score": 0.84
+        },
+        {
+          "word": "you.",
+          "start": 7.155,
+          "end": 7.456,
+          "score": 0.881
+        }
+      ],
+      "avg_logprob": -0.047642391037057946
+    },
+    {
+      "start": 8.398,
+      "end": 10.482,
+      "text": "Ask what you can do for your country.",
+      "words": [
+        {
+          "word": "Ask",
+          "start": 8.398,
+          "end": 8.578,
+          "score": 0.956
+        },
+        {
+          "word": "what",
+          "start": 8.638,
+          "end": 8.819,
+          "score": 0.852
+        },
+        {
+          "word": "you",
+          "start": 8.899,
+          "end": 9.139,
+          "score": 0.909
+        },
+        {
+          "word": "can",
+          "start": 9.239,
+          "end": 9.4,
+          "score": 0.998
+        },
+        {
+          "word": "do",
+          "start": 9.44,
+          "end": 9.62,
+          "score": 0.788
+        },
+        {
+          "word": "for",
+          "start": 9.7,
+          "end": 9.821,
+          "score": 0.9
+        },
+        {
+          "word": "your",
+          "start": 9.861,
+          "end": 10.021,
+          "score": 0.92
+        },
+        {
+          "word": "country.",
+          "start": 10.081,
+          "end": 10.482,
+          "score": 0.984
+        }
+      ],
+      "avg_logprob": -0.047642391037057946
+    }
+  ]
+}

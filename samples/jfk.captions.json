@@ -1,0 +1,156 @@
+[
+  {
+    "text": "And",
+    "startMs": 421,
+    "endMs": 541,
+    "timestampMs": 481,
+    "confidence": 0.646
+  },
+  {
+    "text": " so,",
+    "startMs": 642,
+    "endMs": 962,
+    "timestampMs": 802,
+    "confidence": 0.94
+  },
+  {
+    "text": " my",
+    "startMs": 1022,
+    "endMs": 1243,
+    "timestampMs": 1132,
+    "confidence": 0.983
+  },
+  {
+    "text": " fellow",
+    "startMs": 1323,
+    "endMs": 1644,
+    "timestampMs": 1483,
+    "confidence": 0.961
+  },
+  {
+    "text": " Americans,",
+    "startMs": 1704,
+    "endMs": 2225,
+    "timestampMs": 1965,
+    "confidence": 0.89
+  },
+  {
+    "text": " ask",
+    "startMs": 3548,
+    "endMs": 3788,
+    "timestampMs": 3668,
+    "confidence": 0.83
+  },
+  {
+    "text": " not",
+    "startMs": 4029,
+    "endMs": 4349,
+    "timestampMs": 4189,
+    "confidence": 0.897
+  },
+  {
+    "text": " what",
+    "startMs": 5412,
+    "endMs": 5612,
+    "timestampMs": 5512,
+    "confidence": 0.861
+  },
+  {
+    "text": " your",
+    "startMs": 5652,
+    "endMs": 5852,
+    "timestampMs": 5752,
+    "confidence": 0.8
+  },
+  {
+    "text": " country",
+    "startMs": 5953,
+    "endMs": 6414,
+    "timestampMs": 6184,
+    "confidence": 0.858
+  },
+  {
+    "text": " can",
+    "startMs": 6494,
+    "endMs": 6674,
+    "timestampMs": 6584,
+    "confidence": 0.921
+  },
+  {
+    "text": " do",
+    "startMs": 6694,
+    "endMs": 6895,
+    "timestampMs": 6794,
+    "confidence": 0.867
+  },
+  {
+    "text": " for",
+    "startMs": 6975,
+    "endMs": 7115,
+    "timestampMs": 7045,
+    "confidence": 0.84
+  },
+  {
+    "text": " you.",
+    "startMs": 7155,
+    "endMs": 7456,
+    "timestampMs": 7306,
+    "confidence": 0.881
+  },
+  {
+    "text": " Ask",
+    "startMs": 8398,
+    "endMs": 8578,
+    "timestampMs": 8488,
+    "confidence": 0.956
+  },
+  {
+    "text": " what",
+    "startMs": 8638,
+    "endMs": 8819,
+    "timestampMs": 8728,
+    "confidence": 0.852
+  },
+  {
+    "text": " you",
+    "startMs": 8899,
+    "endMs": 9139,
+    "timestampMs": 9019,
+    "confidence": 0.909
+  },
+  {
+    "text": " can",
+    "startMs": 9239,
+    "endMs": 9400,
+    "timestampMs": 9320,
+    "confidence": 0.998
+  },
+  {
+    "text": " do",
+    "startMs": 9440,
+    "endMs": 9620,
+    "timestampMs": 9530,
+    "confidence": 0.788
+  },
+  {
+    "text": " for",
+    "startMs": 9700,
+    "endMs": 9821,
+    "timestampMs": 9760,
+    "confidence": 0.9
+  },
+  {
+    "text": " your",
+    "startMs": 9861,
+    "endMs": 10021,
+    "timestampMs": 9941,
+    "confidence": 0.92
+  },
+  {
+    "text": " country.",
+    "startMs": 10081,
+    "endMs": 10482,
+    "timestampMs": 10282,
+    "confidence": 0.984
+  }
+]

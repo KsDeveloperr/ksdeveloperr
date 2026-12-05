@@ -56,9 +56,12 @@ export const ReactionTime: React.FC = () => {
             </pattern>
           </defs>
           <rect width={1920} height={1080} fill="url(#grid)" />
-          {SCENES.map((_, i) => (
-            <SceneLayer key={i} i={i} />
-          ))}
+          {/* slow breathing camera so no frame is ever fully static */}
+          <g transform={`translate(960 540) scale(${1.012 + 0.012 * Math.sin(g / 75)}) rotate(${0.25 * Math.sin(g / 110)}) translate(-960 -540)`}>
+            {SCENES.map((_, i) => (
+              <SceneLayer key={i} i={i} />
+            ))}
+          </g>
           <rect x={20} y={20} width={1880} height={1040} stroke={C.dim} strokeWidth={2} fill="none" opacity={0.6} />
         </svg>
       </G.Provider>

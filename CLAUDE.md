@@ -66,7 +66,7 @@ Animated blueprint: glowing line drawings on a dark navy grid. Reference build: 
 
 **Sound** (`public/sfx/`, rebuild with `scripts/make_sfx.py`)
 - Voiceover at 1.0.
-- Ambience at 0.2, ducked to 0.03 at freezes.
+- Ambience at 0.12–0.22 (`amb-cafe`, `amb-lab`, `amb-street`, `amb-room`, `amb-crowd`, `amb-engine`, `amb-night`), ducked to 0.03 at freezes, silent for the climax choice.
 - Sound effects at 0.25–0.6, landing on the exact frame of the action:
   - `switch` when a new scene draws on
   - `tick` for running readouts
@@ -75,4 +75,5 @@ Animated blueprint: glowing line drawings on a dark navy grid. Reference build: 
   - `timestop` when time slows
   - `shimmer` for reveals
   - `ding` for arrivals
+  - `beep` (start lights, UI), `buzzer` (fouls), `bang` (start gun), `hit` (ball strikes), `door`, `keys`, `rev`, `screech`, `crash`, `alarm`, `heartbeat`, `cheer` (keep quiet, 0.3)
 - No meme sounds, and never more than two effects at once.

@@ -5,6 +5,7 @@ import { Title } from "./HelloWorld/Title";
 import { PaperCut } from "./StyleTests/PaperCut";
 import { Blueprint } from "./StyleTests/Blueprint";
 import { MangaInk } from "./StyleTests/MangaInk";
+import { ReactionTime, RT_DURATION } from "./ReactionTime";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -53,6 +54,8 @@ export const RemotionRoot: React.FC = () => {
           titleColor: "#000000",
         }}
       />
+
+      <Composition id="ReactionTime" component={ReactionTime} durationInFrames={RT_DURATION} fps={30} width={1920} height={1080} />
 
       <Folder name="StyleTests">
         <Composition id="StyleA-PaperCut" component={PaperCut} durationInFrames={450} fps={30} width={1920} height={1080} />

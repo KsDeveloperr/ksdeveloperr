@@ -9,3 +9,4 @@ out
 # whisperX Python environment (rebuild with scripts/setup-whisperx.sh)
 .venv-whisperx/
 __pycache__/
+share/

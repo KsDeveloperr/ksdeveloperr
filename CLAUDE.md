@@ -8,7 +8,7 @@ Official Remotion agent skills live in `.agents/skills/` (symlinked to `.claude/
 `remotion-render`, `remotion-studio`, `remotion-create`, `remotion-elements`, `remotion-docs`.
 
 ## Scripts
-When writing a video script, follow `script-rules.md` (hook, structure, sentence style, twist placement, ending).
+When writing a video script, follow `channel/script-rules.md` (hook, structure, sentence style, twist placement, ending).
 
 ## Commands
 - Studio (preview): `npm run dev` → http://localhost:3000

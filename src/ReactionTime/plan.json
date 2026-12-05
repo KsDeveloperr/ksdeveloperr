@@ -1,0 +1,3741 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "title": "Cold open: the café",
+   "ambience": "cafe",
+   "from": 0,
+   "first": 0,
+   "last": 14
+  },
+  {
+   "title": "The numbers + title",
+   "ambience": "lab",
+   "from": 925,
+   "first": 15,
+   "last": 20
+  },
+  {
+   "title": "The lab: brain vs body",
+   "ambience": "lab",
+   "from": 1306,
+   "first": 21,
+   "last": 31
+  },
+  {
+   "title": "The limit and the trick",
+   "ambience": "lab",
+   "from": 1925,
+   "first": 32,
+   "last": 41
+  },
+  {
+   "title": "The street",
+   "ambience": "street",
+   "from": 2610,
+   "first": 42,
+   "last": 50
+  },
+  {
+   "title": "The game",
+   "ambience": "room",
+   "from": 3181,
+   "first": 51,
+   "last": 60
+  },
+  {
+   "title": "Tennis",
+   "ambience": "crowd",
+   "from": 3783,
+   "first": 61,
+   "last": 69
+  },
+  {
+   "title": "Coach Dana: cricket",
+   "ambience": "crowd",
+   "from": 4430,
+   "first": 70,
+   "last": 74
+  },
+  {
+   "title": "Fencing",
+   "ambience": "crowd",
+   "from": 4929,
+   "first": 75,
+   "last": 78
+  },
+  {
+   "title": "Sprint: the false start",
+   "ambience": "crowd",
+   "from": 5172,
+   "first": 79,
+   "last": 92
+  },
+  {
+   "title": "Racing",
+   "ambience": "engine",
+   "from": 6356,
+   "first": 93,
+   "last": 101
+  },
+  {
+   "title": "The cost",
+   "ambience": "night",
+   "from": 6983,
+   "first": 102,
+   "last": 114
+  },
+  {
+   "title": "The final",
+   "ambience": "engine",
+   "from": 8030,
+   "first": 115,
+   "last": 129
+  },
+  {
+   "title": "The choice",
+   "ambience": null,
+   "from": 9101,
+   "first": 130,
+   "last": 146
+  },
+  {
+   "title": "Aftermath and café callback",
+   "ambience": "cafe",
+   "from": 9907,
+   "first": 147,
+   "last": 160
+  },
+  {
+   "title": "The stranger",
+   "ambience": "night",
+   "from": 10699,
+   "first": 161,
+   "last": 167
+  },
+  {
+   "title": "Is any of this real?",
+   "ambience": "lab",
+   "from": 11214,
+   "first": 168,
+   "last": 174
+  },
+  {
+   "title": "Question, subscribe, Part 2",
+   "ambience": "lab",
+   "from": 11841,
+   "first": 175,
+   "last": 177
+  }
+ ],
+ "sentences": [
+  {
+   "i": 0,
+   "start": 3,
+   "end": 34,
+   "text": "It's Tuesday morning.",
+   "visual": "Café exterior draws on; morning sun arc in orange",
+   "onscreen": [
+    {
+     "at": 10,
+     "word": "tuesday",
+     "text": "TUESDAY · 08:14"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3,
+     "word": "it's",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 47,
+   "end": 131,
+   "text": "You're at the cafe on the corner, waiting for your flat white.",
+   "visual": "Push inside: you at a table, cup draws on; caption leader to you",
+   "onscreen": [
+    {
+     "at": 47,
+     "word": "you're",
+     "text": "SUBJECT: YOU"
+    },
+    {
+     "at": 115,
+     "word": "flat",
+     "text": "FLAT WHITE"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 59,
+     "word": "cafe",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 146,
+   "end": 224,
+   "text": "Behind the counter, Maya turns too fast.",
+   "visual": "Camera pushes to the counter; Maya (hair bun) draws on and spins, orange arc",
+   "onscreen": [
+    {
+     "at": 180,
+     "word": "maya",
+     "text": "MAYA"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 191,
+     "word": "turns",
+     "file": "whoosh"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 235,
+   "end": 258,
+   "text": "Her tray tips.",
+   "visual": "Tray tilts; live angle arc",
+   "onscreen": [
+    {
+     "at": 249,
+     "word": "tips",
+     "text": "17°"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 241,
+     "word": "tray",
+     "file": "rattle"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 274,
+   "end": 317,
+   "text": "A glass slides off the edge.",
+   "visual": "Glass slides off, dashed fall trail; stopwatch HUD starts",
+   "onscreen": [
+    {
+     "at": 277,
+     "word": "glass",
+     "text": "HUD 0.000 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 289,
+     "word": "slides",
+     "file": "slide"
+    },
+    {
+     "at": 311,
+     "word": "edge",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 335,
+   "end": 393,
+   "text": "And it just… hangs there.",
+   "visual": "FREEZE: glass turns orange, stopwatch slows, ambience drops",
+   "onscreen": [
+    {
+     "at": 374,
+     "word": "hangs",
+     "text": "PERCEIVED SPEED ×0.1"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 335,
+     "word": "and",
+     "file": "timestop"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 413,
+   "end": 449,
+   "text": "You watch it turn once.",
+   "visual": "Close-up: glass rotates once, rotation arc",
+   "onscreen": [
+    {
+     "at": 442,
+     "word": "once",
+     "text": "ROTATION 1"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 430,
+     "word": "turn",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 472,
+   "end": 484,
+   "text": "Twice.",
+   "visual": "Glass rotates a second time",
+   "onscreen": [
+    {
+     "at": 472,
+     "word": "twice",
+     "text": "ROTATION 2"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 472,
+     "word": "twice",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 504,
+   "end": 618,
+   "text": "A drop of water peels away from the rim and floats like a tiny planet.",
+   "visual": "Droplet peels off the rim; orbit ring draws round it like a planet",
+   "onscreen": [
+    {
+     "at": 506,
+     "word": "drop",
+     "text": "OBJECT 02 · DROPLET"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 606,
+     "word": "planet",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 634,
+   "end": 654,
+   "text": "You lean over.",
+   "visual": "Wide: you lean across, arm arc",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 639,
+     "word": "lean",
+     "file": "whoosh"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 667,
+   "end": 714,
+   "text": "You take the glass out of the air.",
+   "visual": "Hand closes on the glass; glass turns back to cyan",
+   "onscreen": [
+    {
+     "at": 709,
+     "word": "air",
+     "text": "v = 0"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 709,
+     "word": "air",
+     "file": "clink"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 728,
+   "end": 762,
+   "text": "You put it back on the tray.",
+   "visual": "Glass set back on the tray",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 754,
+     "word": "tray",
+     "file": "clink"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 781,
+   "end": 818,
+   "text": "Maya stares at the tray.",
+   "visual": "Maya's eye-lines (dashed) point at the tray, '?' over her head",
+   "onscreen": [
+    {
+     "at": 792,
+     "word": "stares",
+     "text": "?"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 792,
+     "word": "stares",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "start": 833,
+   "end": 848,
+   "text": "Then at you.",
+   "visual": "Eye-lines swing to you",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 842,
+     "word": "you",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "start": 863,
+   "end": 909,
+   "text": "Did you just...how?",
+   "visual": "Speech bubble outline types her line",
+   "onscreen": [
+    {
+     "at": 863,
+     "word": "did",
+     "text": "DID YOU JUST… HOW?"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 15,
+   "start": 925,
+   "end": 945,
+   "text": "Good question.",
+   "visual": "Café erases; big '?' draws on an empty grid",
+   "onscreen": [
+    {
+     "at": 925,
+     "word": "good",
+     "text": "GOOD QUESTION"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 925,
+     "word": "good",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "start": 956,
+   "end": 1081,
+   "text": "Because most people react to something they see in about a quarter of a second.",
+   "visual": "Average person + EYE → BRAIN → HAND diagram; timing bar fills",
+   "onscreen": [
+    {
+     "at": 966,
+     "word": "most",
+     "text": "AVERAGE PERSON"
+    },
+    {
+     "at": 1037,
+     "word": "quarter",
+     "text": "≈ ¼ SECOND"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 984,
+     "word": "react",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "start": 1083,
+   "end": 1128,
+   "text": "250 milliseconds.",
+   "visual": "Big readout: 0.250 s",
+   "onscreen": [
+    {
+     "at": 1083,
+     "word": "250",
+     "text": "250 MS"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1083,
+     "word": "250",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "start": 1143,
+   "end": 1150,
+   "text": "You?",
+   "visual": "You appear beside them",
+   "onscreen": [
+    {
+     "at": 1143,
+     "word": "you",
+     "text": "YOU"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1143,
+     "word": "you",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "start": 1175,
+   "end": 1183,
+   "text": "25.",
+   "visual": "Your bar is 1/10 the length; readout 0.025 s in orange",
+   "onscreen": [
+    {
+     "at": 1175,
+     "word": "25",
+     "text": "25 MS"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1175,
+     "word": "25",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "start": 1202,
+   "end": 1288,
+   "text": "So what if your reaction time was 10 times faster?",
+   "visual": "TITLE CARD: the question types on, large, centred",
+   "onscreen": [
+    {
+     "at": 1209,
+     "word": "what",
+     "text": "WHAT IF YOUR REACTION TIME WAS 10× FASTER?"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1209,
+     "word": "what",
+     "file": "shimmer"
+    },
+    {
+     "at": 1274,
+     "word": "faster",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "start": 1306,
+   "end": 1342,
+   "text": "Here's the first thing you learn.",
+   "visual": "Lab draws on: desk, monitors, window",
+   "onscreen": [
+    {
+     "at": 1318,
+     "word": "first",
+     "text": "LESSON 1"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1306,
+     "word": "here's",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "start": 1354,
+   "end": 1426,
+   "text": "Your brain got the upgrade, your body didn't.",
+   "visual": "Split: brain glows orange vs body stays cyan",
+   "onscreen": [
+    {
+     "at": 1360,
+     "word": "brain",
+     "text": "BRAIN ×10"
+    },
+    {
+     "at": 1406,
+     "word": "body",
+     "text": "BODY ×1"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1380,
+     "word": "upgrade",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "start": 1442,
+   "end": 1503,
+   "text": "A doctor puts you in front of a wall of lights.",
+   "visual": "Doctor (glasses) + a 5×8 wall of lights",
+   "onscreen": [
+    {
+     "at": 1445,
+     "word": "doctor",
+     "text": "DOCTOR"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1494,
+     "word": "lights",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "start": 1521,
+   "end": 1566,
+   "text": "One flashes, you hit it.",
+   "visual": "One light flashes orange; your hand hits it",
+   "onscreen": [
+    {
+     "at": 1558,
+     "word": "hit",
+     "text": "HITS 1"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1526,
+     "word": "flashes",
+     "file": "beep"
+    },
+    {
+     "at": 1558,
+     "word": "hit",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "start": 1580,
+   "end": 1589,
+   "text": "Another.",
+   "visual": "Another light flashes",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 1580,
+     "word": "another",
+     "file": "beep"
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "start": 1600,
+   "end": 1622,
+   "text": "You hit that, too.",
+   "visual": "Hit again",
+   "onscreen": [
+    {
+     "at": 1604,
+     "word": "hit",
+     "text": "HITS 2"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1604,
+     "word": "hit",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "start": 1639,
+   "end": 1704,
+   "text": "After a hundred lights, she stops writing.",
+   "visual": "Counter races to 100; doctor's pen stops",
+   "onscreen": [
+    {
+     "at": 1652,
+     "word": "hundred",
+     "text": "HITS 100"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1639,
+     "word": "after",
+     "file": "tick"
+    },
+    {
+     "at": 1682,
+     "word": "stops",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "start": 1720,
+   "end": 1806,
+   "text": "Your eyes and your brain are ten times quicker, she says.",
+   "visual": "Monitor: EYES and BRAIN bars shoot to ×10",
+   "onscreen": [
+    {
+     "at": 1730,
+     "word": "eyes",
+     "text": "EYES ×10 · BRAIN ×10"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1779,
+     "word": "quicker",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "start": 1819,
+   "end": 1839,
+   "text": "But your muscles?",
+   "visual": "Arm muscle outline with a '?' gauge",
+   "onscreen": [
+    {
+     "at": 1828,
+     "word": "muscles",
+     "text": "MUSCLES ?"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1828,
+     "word": "muscles",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "start": 1851,
+   "end": 1874,
+   "text": "Completely normal.",
+   "visual": "Gauge settles at ×1",
+   "onscreen": [
+    {
+     "at": 1865,
+     "word": "normal",
+     "text": "MUSCLES ×1"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1865,
+     "word": "normal",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "start": 1885,
+   "end": 1913,
+   "text": "And that's your limit.",
+   "visual": "Orange line slams across: the limit",
+   "onscreen": [
+    {
+     "at": 1904,
+     "word": "limit",
+     "text": "YOUR LIMIT"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1904,
+     "word": "limit",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "start": 1925,
+   "end": 2026,
+   "text": "You see everything early, but you still move at human speed.",
+   "visual": "Two timelines: SEE marker early, MOVE bar at human speed",
+   "onscreen": [
+    {
+     "at": 1930,
+     "word": "see",
+     "text": "SEE"
+    },
+    {
+     "at": 1993,
+     "word": "move",
+     "text": "MOVE"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1957,
+     "word": "early",
+     "file": "whoosh"
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "start": 2043,
+   "end": 2125,
+   "text": "Your nerves already carry signals at up to around 120 meters a second.",
+   "visual": "Pulse travels brain → hand along a nerve line",
+   "onscreen": [
+    {
+     "at": 2109,
+     "word": "120",
+     "text": "≈ 120 M/S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2082,
+     "word": "signals",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "start": 2179,
+   "end": 2223,
+   "text": "That part was never the problem.",
+   "visual": "Nerve line ticks green; 'SPEED' crossed out",
+   "onscreen": [
+    {
+     "at": 2199,
+     "word": "never",
+     "text": "NOT THE PROBLEM"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2210,
+     "word": "problem",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "start": 2236,
+   "end": 2281,
+   "text": "The problem is deciding.",
+   "visual": "Decision node in the brain lights orange",
+   "onscreen": [
+    {
+     "at": 2263,
+     "word": "deciding",
+     "text": "DECIDING"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2263,
+     "word": "deciding",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "start": 2295,
+   "end": 2391,
+   "text": "And now you decide before anyone else has finished noticing.",
+   "visual": "Row of people still noticing ('…') vs you already decided (✓)",
+   "onscreen": [
+    {
+     "at": 2318,
+     "word": "decide",
+     "text": "DECIDED"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2331,
+     "word": "before",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "start": 2406,
+   "end": 2432,
+   "text": "So you learn a trick.",
+   "visual": "Notebook page flips open",
+   "onscreen": [
+    {
+     "at": 2424,
+     "word": "trick",
+     "text": "THE TRICK"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2415,
+     "word": "learn",
+     "file": "page-turn"
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "start": 2448,
+   "end": 2468,
+   "text": "Small moves.",
+   "visual": "Short arrow draws",
+   "onscreen": [
+    {
+     "at": 2448,
+     "word": "small",
+     "text": "SMALL MOVES"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2448,
+     "word": "small",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 39,
+   "start": 2481,
+   "end": 2501,
+   "text": "Early moves.",
+   "visual": "Arrow starts early on a timeline",
+   "onscreen": [
+    {
+     "at": 2481,
+     "word": "early",
+     "text": "EARLY MOVES"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2481,
+     "word": "early",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 40,
+   "start": 2514,
+   "end": 2552,
+   "text": "You don't outrun the world.",
+   "visual": "Runner vs a spinning globe; OUTRUN crossed out",
+   "onscreen": [
+    {
+     "at": 2527,
+     "word": "outrun",
+     "text": "OUTRUN ✗"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2527,
+     "word": "outrun",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 41,
+   "start": 2561,
+   "end": 2591,
+   "text": "You get there first.",
+   "visual": "You reach the flag first",
+   "onscreen": [
+    {
+     "at": 2579,
+     "word": "first",
+     "text": "FIRST"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2579,
+     "word": "first",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 42,
+   "start": 2610,
+   "end": 2663,
+   "text": "Out on the street, it starts paying off.",
+   "visual": "Street draws on: buildings, bike lane",
+   "onscreen": [
+    {
+     "at": 2621,
+     "word": "street",
+     "text": "STREET"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2621,
+     "word": "street",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 43,
+   "start": 2680,
+   "end": 2740,
+   "text": "A phone slips from a man's back pocket.",
+   "visual": "Man walking; phone slips from his pocket, fall trail",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 2694,
+     "word": "slips",
+     "file": "slide"
+    }
+   ]
+  },
+  {
+   "i": 44,
+   "start": 2747,
+   "end": 2797,
+   "text": "You catch it before it reaches his knee.",
+   "visual": "Your hand catches it above his knee",
+   "onscreen": [
+    {
+     "at": 2752,
+     "word": "catch",
+     "text": "CAUGHT"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2752,
+     "word": "catch",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 45,
+   "start": 2814,
+   "end": 2878,
+   "text": "A car door swings open into the bike lane.",
+   "visual": "Car door swings open, angle arc",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 2833,
+     "word": "swings",
+     "file": "door"
+    }
+   ]
+  },
+  {
+   "i": 46,
+   "start": 2884,
+   "end": 2941,
+   "text": "You pull the cyclist back by his sleeve.",
+   "visual": "You pull the cyclist back, dashed path",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 2890,
+     "word": "pull",
+     "file": "whoosh"
+    }
+   ]
+  },
+  {
+   "i": 47,
+   "start": 2952,
+   "end": 2993,
+   "text": "He never even sees the door.",
+   "visual": "Cyclist's eye-line misses the door",
+   "onscreen": [
+    {
+     "at": 2956,
+     "word": "never",
+     "text": "UNAWARE"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2986,
+     "word": "door",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 48,
+   "start": 3008,
+   "end": 3055,
+   "text": "A toddler lets go of a balloon.",
+   "visual": "Toddler; balloon starts rising, dashed path",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 3044,
+     "word": "balloon",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 49,
+   "start": 3070,
+   "end": 3114,
+   "text": "Fine, you let that one go.",
+   "visual": "Balloon drifts off; you shrug",
+   "onscreen": [
+    {
+     "at": 3107,
+     "word": "go",
+     "text": "LET GO"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3070,
+     "word": "fine",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 50,
+   "start": 3122,
+   "end": 3167,
+   "text": "You're fast, not a hero.",
+   "visual": "Label",
+   "onscreen": [
+    {
+     "at": 3129,
+     "word": "fast",
+     "text": "FAST ≠ HERO"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3156,
+     "word": "hero",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 51,
+   "start": 3181,
+   "end": 3227,
+   "text": "Then you go home and open a game.",
+   "visual": "Bedroom desk + monitor draws on",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 3195,
+     "word": "home",
+     "file": "switch"
+    },
+    {
+     "at": 3219,
+     "word": "game",
+     "file": "keys"
+    }
+   ]
+  },
+  {
+   "i": 52,
+   "start": 3242,
+   "end": 3347,
+   "text": "Some competitive shooters update 128 times a second.",
+   "visual": "Monitor shows a strip of 128 update bars",
+   "onscreen": [
+    {
+     "at": 3291,
+     "word": "128",
+     "text": "128 UPDATES / S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3279,
+     "word": "update",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 53,
+   "start": 3359,
+   "end": 3403,
+   "text": "For you, that's not fast.",
+   "visual": "Bars spread apart from your point of view",
+   "onscreen": [
+    {
+     "at": 3391,
+     "word": "fast",
+     "text": "TO YOU: SLOW"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3385,
+     "word": "not",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 54,
+   "start": 3411,
+   "end": 3464,
+   "text": "That's a slideshow with extra steps.",
+   "visual": "Screen splits into slides",
+   "onscreen": [
+    {
+     "at": 3421,
+     "word": "slideshow",
+     "text": "SLIDESHOW"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3421,
+     "word": "slideshow",
+     "file": "shutter-modern"
+    }
+   ]
+  },
+  {
+   "i": 55,
+   "start": 3482,
+   "end": 3557,
+   "text": "Enemies walk around corners like they're stuck in honey.",
+   "visual": "Enemies with wavy honey lines round them",
+   "onscreen": [
+    {
+     "at": 3548,
+     "word": "honey",
+     "text": "×0.1"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3533,
+     "word": "stuck",
+     "file": "slide"
+    }
+   ]
+  },
+  {
+   "i": 56,
+   "start": 3570,
+   "end": 3617,
+   "text": "You win 30 rounds in a row.",
+   "visual": "Win counter climbs to 30",
+   "onscreen": [
+    {
+     "at": 3587,
+     "word": "30",
+     "text": "WINS 30"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3611,
+     "word": "row",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 57,
+   "start": 3631,
+   "end": 3655,
+   "text": "Then you get banned.",
+   "visual": "BANNED stamp in orange",
+   "onscreen": [
+    {
+     "at": 3645,
+     "word": "banned",
+     "text": "BANNED"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3645,
+     "word": "banned",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 58,
+   "start": 3668,
+   "end": 3676,
+   "text": "Reason?",
+   "visual": "Report form field",
+   "onscreen": [
+    {
+     "at": 3668,
+     "word": "reason",
+     "text": "REASON:"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3668,
+     "word": "reason",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 59,
+   "start": 3691,
+   "end": 3732,
+   "text": "Inhuman reaction speed.",
+   "visual": "Field types the reason",
+   "onscreen": [
+    {
+     "at": 3691,
+     "word": "inhuman",
+     "text": "INHUMAN REACTION SPEED"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3691,
+     "word": "inhuman",
+     "file": "keys"
+    }
+   ]
+  },
+  {
+   "i": 60,
+   "start": 3759,
+   "end": 3767,
+   "text": "Fair.",
+   "visual": "You shrug",
+   "onscreen": [
+    {
+     "at": 3759,
+     "word": "fair",
+     "text": "FAIR."
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 61,
+   "start": 3783,
+   "end": 3853,
+   "text": "So you try something where nobody can call you a cheater.",
+   "visual": "Checklist: CHEAT-PROOF SPORT",
+   "onscreen": [
+    {
+     "at": 3815,
+     "word": "nobody",
+     "text": "NO CHEATING POSSIBLE"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3791,
+     "word": "try",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 62,
+   "start": 3867,
+   "end": 3880,
+   "text": "Tennis.",
+   "visual": "Tennis court draws on (top view)",
+   "onscreen": [
+    {
+     "at": 3867,
+     "word": "tennis",
+     "text": "TENNIS"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3867,
+     "word": "tennis",
+     "file": "hit"
+    }
+   ]
+  },
+  {
+   "i": 63,
+   "start": 3898,
+   "end": 3989,
+   "text": "A fast pro-serve crosses the court in about half a second.",
+   "visual": "Serve: dashed path across the court; timer",
+   "onscreen": [
+    {
+     "at": 3968,
+     "word": "half",
+     "text": "≈ 0.5 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3931,
+     "word": "crosses",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 64,
+   "start": 4001,
+   "end": 4051,
+   "text": "For a normal player, that's a guess.",
+   "visual": "Normal player: '?'",
+   "onscreen": [
+    {
+     "at": 4041,
+     "word": "guess",
+     "text": "GUESS"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4041,
+     "word": "guess",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 65,
+   "start": 4065,
+   "end": 4128,
+   "text": "For you, it's five full seconds.",
+   "visual": "You: the same serve reads 5.0 s",
+   "onscreen": [
+    {
+     "at": 4093,
+     "word": "five",
+     "text": "5.0 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4093,
+     "word": "five",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 66,
+   "start": 4142,
+   "end": 4235,
+   "text": "Enough time to watch the spin, pick a corner, and yawn.",
+   "visual": "Spin arrows, corner target, 'z'",
+   "onscreen": [
+    {
+     "at": 4175,
+     "word": "spin",
+     "text": "SPIN"
+    },
+    {
+     "at": 4203,
+     "word": "corner",
+     "text": "CORNER"
+    },
+    {
+     "at": 4225,
+     "word": "yawn",
+     "text": "YAWN"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4175,
+     "word": "spin",
+     "file": "tick"
+    },
+    {
+     "at": 4203,
+     "word": "corner",
+     "file": "hit"
+    }
+   ]
+  },
+  {
+   "i": 67,
+   "start": 4250,
+   "end": 4266,
+   "text": "Six love.",
+   "visual": "Scoreboard set 1",
+   "onscreen": [
+    {
+     "at": 4250,
+     "word": "six",
+     "text": "6–0"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4250,
+     "word": "six",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 68,
+   "start": 4280,
+   "end": 4295,
+   "text": "Six love.",
+   "visual": "Scoreboard set 2",
+   "onscreen": [
+    {
+     "at": 4280,
+     "word": "six",
+     "text": "6–0"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4280,
+     "word": "six",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 69,
+   "start": 4313,
+   "end": 4415,
+   "text": "The club captain asks for your number, then asks for your doctors.",
+   "visual": "Club captain with clipboard: two form fields",
+   "onscreen": [
+    {
+     "at": 4355,
+     "word": "number",
+     "text": "NUMBER?"
+    },
+    {
+     "at": 4400,
+     "word": "doctors",
+     "text": "DOCTOR?"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4324,
+     "word": "captain",
+     "file": "page-turn"
+    }
+   ]
+  },
+  {
+   "i": 70,
+   "start": 4430,
+   "end": 4534,
+   "text": "Within a month, a coach called Dana wants to see what you can really do.",
+   "visual": "Calendar flips a month; Coach Dana (cap) draws on",
+   "onscreen": [
+    {
+     "at": 4472,
+     "word": "dana",
+     "text": "COACH DANA"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4441,
+     "word": "month",
+     "file": "page-turn"
+    }
+   ]
+  },
+  {
+   "i": 71,
+   "start": 4548,
+   "end": 4680,
+   "text": "She starts with cricket, a bowling machine at 150 kilometers an hour.",
+   "visual": "Bowling machine draws on",
+   "onscreen": [
+    {
+     "at": 4626,
+     "word": "150",
+     "text": "150 KM/H"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4566,
+     "word": "cricket",
+     "file": "switch"
+    },
+    {
+     "at": 4626,
+     "word": "150",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 72,
+   "start": 4694,
+   "end": 4761,
+   "text": "The ball reaches you in under half a second.",
+   "visual": "Ball's dashed path; timer",
+   "onscreen": [
+    {
+     "at": 4739,
+     "word": "half",
+     "text": "< 0.5 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4707,
+     "word": "reaches",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 73,
+   "start": 4774,
+   "end": 4852,
+   "text": "You watch the seams spin like a slow fan.",
+   "visual": "Seam spins slowly like fan blades",
+   "onscreen": [
+    {
+     "at": 4794,
+     "word": "seams",
+     "text": "SEAM"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4808,
+     "word": "spin",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 74,
+   "start": 4866,
+   "end": 4911,
+   "text": "You hit every single one.",
+   "visual": "Hit counter: every ball",
+   "onscreen": [
+    {
+     "at": 4882,
+     "word": "every",
+     "text": "ALL HIT"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4871,
+     "word": "hit",
+     "file": "hit"
+    }
+   ]
+  },
+  {
+   "i": 75,
+   "start": 4929,
+   "end": 4953,
+   "text": "Then fencing.",
+   "visual": "Fencing strip draws on",
+   "onscreen": [
+    {
+     "at": 4938,
+     "word": "fencing",
+     "text": "FENCING"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 4938,
+     "word": "fencing",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 76,
+   "start": 4965,
+   "end": 5037,
+   "text": "Your opponent lunges and you're already gone.",
+   "visual": "Opponent lunges (trail); you're already gone (ghost outline)",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 4985,
+     "word": "lunges",
+     "file": "whoosh"
+    },
+    {
+     "at": 5028,
+     "word": "gone",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 77,
+   "start": 5055,
+   "end": 5112,
+   "text": "Dana writes one word on her clipboard.",
+   "visual": "Dana's clipboard",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 5064,
+     "word": "writes",
+     "file": "page-turn"
+    }
+   ]
+  },
+  {
+   "i": 78,
+   "start": 5129,
+   "end": 5153,
+   "text": "Ridiculous.",
+   "visual": "One word writes on",
+   "onscreen": [
+    {
+     "at": 5129,
+     "word": "ridiculous",
+     "text": "RIDICULOUS"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 5129,
+     "word": "ridiculous",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 79,
+   "start": 5172,
+   "end": 5198,
+   "text": "Then sprinting.",
+   "visual": "Running track lanes draw on",
+   "onscreen": [
+    {
+     "at": 5183,
+     "word": "sprinting",
+     "text": "SPRINT"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 5183,
+     "word": "sprinting",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 80,
+   "start": 5213,
+   "end": 5272,
+   "text": "And this is where the world pushes back.",
+   "visual": "A wall pushes back at you",
+   "onscreen": [
+    {
+     "at": 5243,
+     "word": "world",
+     "text": "THE RULES"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 5264,
+     "word": "back",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 81,
+   "start": 5288,
+   "end": 5441,
+   "text": "In athletics, if you react to the gun in less than a tenth of a second, it doesn't count as fast.",
+   "visual": "Timeline 0 → 0.1 s with an orange danger zone",
+   "onscreen": [
+    {
+     "at": 5371,
+     "word": "tenth",
+     "text": "< 0.100 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 5341,
+     "word": "gun",
+     "file": "bang"
+    }
+   ]
+  },
+  {
+   "i": 82,
+   "start": 5454,
+   "end": 5495,
+   "text": "It counts as a false start.",
+   "visual": "Zone labelled",
+   "onscreen": [
+    {
+     "at": 5475,
+     "word": "false",
+     "text": "FALSE START"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 5475,
+     "word": "false",
+     "file": "buzzer"
+    }
+   ]
+  },
+  {
+   "i": 83,
+   "start": 5511,
+   "end": 5617,
+   "text": "The rule says no human can do that, so you must have guessed.",
+   "visual": "Rule-book page",
+   "onscreen": [
+    {
+     "at": 5545,
+     "word": "human",
+     "text": "'NO HUMAN CAN'"
+    },
+    {
+     "at": 5607,
+     "word": "guessed",
+     "text": "= GUESSED"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 5515,
+     "word": "rule",
+     "file": "page-turn"
+    }
+   ]
+  },
+  {
+   "i": 84,
+   "start": 5632,
+   "end": 5819,
+   "text": "When Usain Bolt set the 100 meter world record of 9.58, his reaction was 0.146.",
+   "visual": "Bolt silhouette outline + readouts",
+   "onscreen": [
+    {
+     "at": 5649,
+     "word": "bolt",
+     "text": "USAIN BOLT · BERLIN 2009"
+    },
+    {
+     "at": 5712,
+     "word": "9.58",
+     "text": "9.58"
+    },
+    {
+     "at": 5784,
+     "word": "0.146",
+     "text": "RT 0.146"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 5712,
+     "word": "9.58",
+     "file": "tick"
+    },
+    {
+     "at": 5784,
+     "word": "0.146",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 85,
+   "start": 5847,
+   "end": 5858,
+   "text": "Yours?",
+   "visual": "You",
+   "onscreen": [
+    {
+     "at": 5847,
+     "word": "yours",
+     "text": "YOU"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 5847,
+     "word": "yours",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 86,
+   "start": 5873,
+   "end": 5904,
+   "text": "0.025.",
+   "visual": "Your readout, under the 0.100 line, orange",
+   "onscreen": [
+    {
+     "at": 5873,
+     "word": "0.025",
+     "text": "RT 0.025"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 5873,
+     "word": "0.025",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 87,
+   "start": 5906,
+   "end": 5976,
+   "text": "The results board loads.",
+   "visual": "Results board draws on",
+   "onscreen": [
+    {
+     "at": 5943,
+     "word": "results",
+     "text": "RESULTS"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 5943,
+     "word": "results",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 88,
+   "start": 5995,
+   "end": 6026,
+   "text": "Every name in white.",
+   "visual": "Names fill in white",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 6017,
+     "word": "white",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 89,
+   "start": 6041,
+   "end": 6104,
+   "text": "Yours at the bottom in red.",
+   "visual": "Your row, last, orange",
+   "onscreen": [
+    {
+     "at": 6097,
+     "word": "red",
+     "text": "YOU · DSQ"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 6097,
+     "word": "red",
+     "file": "buzzer"
+    }
+   ]
+  },
+  {
+   "i": 90,
+   "start": 6121,
+   "end": 6200,
+   "text": "Disqualified for being too fast.",
+   "visual": "Stamp",
+   "onscreen": [
+    {
+     "at": 6121,
+     "word": "disqualified",
+     "text": "DISQUALIFIED"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 6121,
+     "word": "disqualified",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 91,
+   "start": 6217,
+   "end": 6247,
+   "text": "Dana just laughs.",
+   "visual": "Dana laughing (lines around her)",
+   "onscreen": [],
+   "sfx": []
+  },
+  {
+   "i": 92,
+   "start": 6265,
+   "end": 6338,
+   "text": "Okay, we need a sport that wants you early.",
+   "visual": "Label",
+   "onscreen": [
+    {
+     "at": 6328,
+     "word": "early",
+     "text": "WANTS YOU EARLY"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 6328,
+     "word": "early",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 93,
+   "start": 6356,
+   "end": 6370,
+   "text": "Racing.",
+   "visual": "Start-light gantry draws on",
+   "onscreen": [
+    {
+     "at": 6356,
+     "word": "racing",
+     "text": "RACING"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 6356,
+     "word": "racing",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 94,
+   "start": 6386,
+   "end": 6505,
+   "text": "A Formula One driver reacts to the start lights in about two tenths of a second.",
+   "visual": "Five lights go out; F1 readout",
+   "onscreen": [
+    {
+     "at": 6478,
+     "word": "tenths",
+     "text": "F1 ≈ 0.2 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 6449,
+     "word": "lights",
+     "file": "beep"
+    }
+   ]
+  },
+  {
+   "i": 95,
+   "start": 6517,
+   "end": 6561,
+   "text": "You do it in two hundredths.",
+   "visual": "Your readout, orange",
+   "onscreen": [
+    {
+     "at": 6548,
+     "word": "hundredths",
+     "text": "YOU 0.02 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 6548,
+     "word": "hundredths",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 96,
+   "start": 6577,
+   "end": 6629,
+   "text": "You start in junior single-seaters.",
+   "visual": "Junior single-seater outline",
+   "onscreen": [
+    {
+     "at": 6597,
+     "word": "junior",
+     "text": "JUNIOR SINGLE-SEATERS"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 6583,
+     "word": "start",
+     "file": "rev"
+    }
+   ]
+  },
+  {
+   "i": 97,
+   "start": 6643,
+   "end": 6690,
+   "text": "Small moves, early moves.",
+   "visual": "Steering wheel: tiny early inputs",
+   "onscreen": [
+    {
+     "at": 6643,
+     "word": "small",
+     "text": "SMALL · EARLY"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 6643,
+     "word": "small",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 98,
+   "start": 6703,
+   "end": 6781,
+   "text": "The cars around you seem to be steering through syrup.",
+   "visual": "Other cars with syrup lines",
+   "onscreen": [
+    {
+     "at": 6769,
+     "word": "syrup",
+     "text": "×0.1"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 6769,
+     "word": "syrup",
+     "file": "slide"
+    }
+   ]
+  },
+  {
+   "i": 99,
+   "start": 6795,
+   "end": 6866,
+   "text": "You win your first race by eleven seconds.",
+   "visual": "Finish line; gap readout",
+   "onscreen": [
+    {
+     "at": 6839,
+     "word": "eleven",
+     "text": "+11.0 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 6839,
+     "word": "eleven",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 100,
+   "start": 6881,
+   "end": 6906,
+   "text": "You should be happy.",
+   "visual": "Podium",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 6895,
+     "word": "happy",
+     "file": "cheer"
+    }
+   ]
+  },
+  {
+   "i": 101,
+   "start": 6920,
+   "end": 6949,
+   "text": "You almost are.",
+   "visual": "Your smile line flattens",
+   "onscreen": [],
+   "sfx": []
+  },
+  {
+   "i": 102,
+   "start": 6983,
+   "end": 7079,
+   "text": "But here's what nobody tells you about being ten times faster.",
+   "visual": "Grid dims; everything slows",
+   "onscreen": [
+    {
+     "at": 7006,
+     "word": "nobody",
+     "text": "THE COST"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 7006,
+     "word": "nobody",
+     "file": "timestop"
+    }
+   ]
+  },
+  {
+   "i": 103,
+   "start": 7100,
+   "end": 7165,
+   "text": "Everything else is ten times slower.",
+   "visual": "Clock hand crawling",
+   "onscreen": [
+    {
+     "at": 7153,
+     "word": "slower",
+     "text": "EVERYTHING ×0.1"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 7153,
+     "word": "slower",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 104,
+   "start": 7166,
+   "end": 7261,
+   "text": "A 30-second voice note feels like five minutes.",
+   "visual": "Voice note bar stretches 0:30 → 5:00",
+   "onscreen": [
+    {
+     "at": 7206,
+     "word": "voice",
+     "text": "0:30"
+    },
+    {
+     "at": 7240,
+     "word": "five",
+     "text": "→ 5:00"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 7206,
+     "word": "voice",
+     "file": "beep"
+    }
+   ]
+  },
+  {
+   "i": 105,
+   "start": 7274,
+   "end": 7378,
+   "text": "Your friends tell a joke and you get the punchline while they're still on the setup.",
+   "visual": "Friends' speech bubble; your laugh mark lands before the punchline",
+   "onscreen": [
+    {
+     "at": 7326,
+     "word": "punchline",
+     "text": "PUNCHLINE"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 7326,
+     "word": "punchline",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 106,
+   "start": 7389,
+   "end": 7435,
+   "text": "You start finishing their sentences.",
+   "visual": "You complete their bubbles",
+   "onscreen": [
+    {
+     "at": 7401,
+     "word": "finishing",
+     "text": "…"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 7401,
+     "word": "finishing",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 107,
+   "start": 7452,
+   "end": 7477,
+   "text": "They stop calling.",
+   "visual": "Phone: no calls",
+   "onscreen": [
+    {
+     "at": 7465,
+     "word": "calling",
+     "text": "0 CALLS"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 108,
+   "start": 7492,
+   "end": 7563,
+   "text": "Waiting for a kettle feels like waiting for winter.",
+   "visual": "Kettle progress bar crawls; snowflake draws",
+   "onscreen": [
+    {
+     "at": 7509,
+     "word": "kettle",
+     "text": "WAITING…"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 7552,
+     "word": "winter",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 109,
+   "start": 7579,
+   "end": 7692,
+   "text": "Some nights you lie in the dark and count the seconds between your own heartbeats.",
+   "visual": "Night: you lying down; heartbeat line",
+   "onscreen": [
+    {
+     "at": 7677,
+     "word": "heartbeats",
+     "text": "♥"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 7631,
+     "word": "count",
+     "file": "heartbeat"
+    }
+   ]
+  },
+  {
+   "i": 110,
+   "start": 7706,
+   "end": 7758,
+   "text": "They feel like they're getting further apart.",
+   "visual": "Beats spread further apart",
+   "onscreen": [
+    {
+     "at": 7736,
+     "word": "further",
+     "text": "INTERVAL ↑"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 7736,
+     "word": "further",
+     "file": "heartbeat"
+    }
+   ]
+  },
+  {
+   "i": 111,
+   "start": 7773,
+   "end": 7863,
+   "text": "The only person who doesn't get tired of you is Maya.",
+   "visual": "Maya draws on in warm orange",
+   "onscreen": [
+    {
+     "at": 7851,
+     "word": "maya",
+     "text": "MAYA"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 7851,
+     "word": "maya",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 112,
+   "start": 7874,
+   "end": 7918,
+   "text": "She talks slowly on purpose.",
+   "visual": "Her speech waveform stretches",
+   "onscreen": [
+    {
+     "at": 7887,
+     "word": "slowly",
+     "text": "SLOW · ON PURPOSE"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 113,
+   "start": 7930,
+   "end": 7973,
+   "text": "She says it so you can enjoy it.",
+   "visual": "Her bubble",
+   "onscreen": [
+    {
+     "at": 7960,
+     "word": "enjoy",
+     "text": "SO YOU CAN ENJOY IT"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 114,
+   "start": 7986,
+   "end": 7997,
+   "text": "You do.",
+   "visual": "Both of you, side by side",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 7991,
+     "word": "do",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 115,
+   "start": 8030,
+   "end": 8064,
+   "text": "The championship final.",
+   "visual": "Title",
+   "onscreen": [
+    {
+     "at": 8034,
+     "word": "championship",
+     "text": "CHAMPIONSHIP FINAL"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8034,
+     "word": "championship",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 116,
+   "start": 8076,
+   "end": 8093,
+   "text": "Last lap.",
+   "visual": "Lap board",
+   "onscreen": [
+    {
+     "at": 8076,
+     "word": "last",
+     "text": "LAST LAP"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8086,
+     "word": "lap",
+     "file": "beep"
+    }
+   ]
+  },
+  {
+   "i": 117,
+   "start": 8103,
+   "end": 8169,
+   "text": "You're second, right on the leader's gearbox.",
+   "visual": "Top-view track: you P2 behind the leader",
+   "onscreen": [
+    {
+     "at": 8110,
+     "word": "second",
+     "text": "P2"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8153,
+     "word": "gearbox",
+     "file": "rev"
+    }
+   ]
+  },
+  {
+   "i": 118,
+   "start": 8180,
+   "end": 8271,
+   "text": "Then, at the last corner, his car snaps sideways.",
+   "visual": "Leader's car snaps sideways, rotation arc",
+   "onscreen": [
+    {
+     "at": 8256,
+     "word": "sideways",
+     "text": "SIDEWAYS"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8244,
+     "word": "snaps",
+     "file": "screech"
+    }
+   ]
+  },
+  {
+   "i": 119,
+   "start": 8283,
+   "end": 8334,
+   "text": "To him, it happens in an instant.",
+   "visual": "Leader's view",
+   "onscreen": [
+    {
+     "at": 8321,
+     "word": "instant",
+     "text": "INSTANT"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 120,
+   "start": 8343,
+   "end": 8395,
+   "text": "To you, it happens like weather.",
+   "visual": "Your view: same moment, slowed",
+   "onscreen": [
+    {
+     "at": 8385,
+     "word": "weather",
+     "text": "×0.1"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8385,
+     "word": "weather",
+     "file": "timestop"
+    }
+   ]
+  },
+  {
+   "i": 121,
+   "start": 8406,
+   "end": 8564,
+   "text": "You see his car hit the barrier, you see it spin back across the track, and you see something else.",
+   "visual": "Car hits the barrier, spins back across the track",
+   "onscreen": [
+    {
+     "at": 8559,
+     "word": "else",
+     "text": "!"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8440,
+     "word": "barrier",
+     "file": "crash"
+    },
+    {
+     "at": 8474,
+     "word": "spin",
+     "file": "whoosh"
+    }
+   ]
+  },
+  {
+   "i": 122,
+   "start": 8577,
+   "end": 8671,
+   "text": "A marshal running out to the gravel, right in its path.",
+   "visual": "Marshal (vest stripes) runs out; paths cross",
+   "onscreen": [
+    {
+     "at": 8580,
+     "word": "marshal",
+     "text": "MARSHAL"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8580,
+     "word": "marshal",
+     "file": "alarm"
+    }
+   ]
+  },
+  {
+   "i": 123,
+   "start": 8682,
+   "end": 8715,
+   "text": "You have half a second.",
+   "visual": "Timer",
+   "onscreen": [
+    {
+     "at": 8694,
+     "word": "half",
+     "text": "0.5 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8694,
+     "word": "half",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 124,
+   "start": 8724,
+   "end": 8764,
+   "text": "For you, that's five.",
+   "visual": "Your timer",
+   "onscreen": [
+    {
+     "at": 8753,
+     "word": "five",
+     "text": "5.0 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8753,
+     "word": "five",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 125,
+   "start": 8774,
+   "end": 8854,
+   "text": "There's a gap on the inside, wide enough for one car.",
+   "visual": "Gap on the inside, dashed corridor",
+   "onscreen": [
+    {
+     "at": 8785,
+     "word": "gap",
+     "text": "GAP"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8785,
+     "word": "gap",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 126,
+   "start": 8866,
+   "end": 8903,
+   "text": "Take it and you're champion.",
+   "visual": "Trophy outline",
+   "onscreen": [
+    {
+     "at": 8889,
+     "word": "champion",
+     "text": "CHAMPION"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8889,
+     "word": "champion",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 127,
+   "start": 8914,
+   "end": 8938,
+   "text": "Or turn in.",
+   "visual": "Arrow turns in",
+   "onscreen": [
+    {
+     "at": 8924,
+     "word": "turn",
+     "text": "TURN IN"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8924,
+     "word": "turn",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 128,
+   "start": 8947,
+   "end": 9005,
+   "text": "Put your car between his and the Marshall.",
+   "visual": "Path between his car and the marshal",
+   "onscreen": [
+    {
+     "at": 8965,
+     "word": "between",
+     "text": "SHIELD"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 8965,
+     "word": "between",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 129,
+   "start": 9014,
+   "end": 9063,
+   "text": "Lose everything you've trained for.",
+   "visual": "Trophy crossed out",
+   "onscreen": [
+    {
+     "at": 9014,
+     "word": "lose",
+     "text": "LOSE EVERYTHING"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9014,
+     "word": "lose",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 130,
+   "start": 9101,
+   "end": 9119,
+   "text": "No music.",
+   "visual": "All sound drops; music note crossed",
+   "onscreen": [
+    {
+     "at": 9107,
+     "word": "music",
+     "text": "NO MUSIC"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 131,
+   "start": 9133,
+   "end": 9149,
+   "text": "No crowd.",
+   "visual": "Crowd icon crossed",
+   "onscreen": [
+    {
+     "at": 9139,
+     "word": "crowd",
+     "text": "NO CROWD"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 132,
+   "start": 9158,
+   "end": 9225,
+   "text": "Just you and five slow seconds.",
+   "visual": "Only you and a 5.0 s countdown",
+   "onscreen": [
+    {
+     "at": 9187,
+     "word": "five",
+     "text": "5.0 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9187,
+     "word": "five",
+     "file": "heartbeat"
+    }
+   ]
+  },
+  {
+   "i": 133,
+   "start": 9238,
+   "end": 9279,
+   "text": "And here's the thing about your limit.",
+   "visual": "YOUR LIMIT label returns (callback)",
+   "onscreen": [
+    {
+     "at": 9270,
+     "word": "limit",
+     "text": "YOUR LIMIT"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 134,
+   "start": 9288,
+   "end": 9317,
+   "text": "Your hands are normal.",
+   "visual": "Hands ×1",
+   "onscreen": [
+    {
+     "at": 9294,
+     "word": "hands",
+     "text": "HANDS ×1"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9294,
+     "word": "hands",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 135,
+   "start": 9325,
+   "end": 9372,
+   "text": "You can't make a huge move late.",
+   "visual": "Big late arrow crossed out",
+   "onscreen": [
+    {
+     "at": 9365,
+     "word": "late",
+     "text": "LATE ✗"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9365,
+     "word": "late",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 136,
+   "start": 9379,
+   "end": 9471,
+   "text": "But you saw this coming a tenth of a second before anyone else.",
+   "visual": "Timeline: your mark 0.1 s ahead",
+   "onscreen": [
+    {
+     "at": 9416,
+     "word": "tenth",
+     "text": "+0.1 S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9416,
+     "word": "tenth",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 137,
+   "start": 9482,
+   "end": 9511,
+   "text": "So you started small.",
+   "visual": "Small arrow",
+   "onscreen": [
+    {
+     "at": 9500,
+     "word": "small",
+     "text": "SMALL"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9500,
+     "word": "small",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 138,
+   "start": 9522,
+   "end": 9531,
+   "text": "Early.",
+   "visual": "Early marker",
+   "onscreen": [
+    {
+     "at": 9522,
+     "word": "early",
+     "text": "EARLY"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9522,
+     "word": "early",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 139,
+   "start": 9542,
+   "end": 9569,
+   "text": "A touch of steering.",
+   "visual": "Steering readout nudges",
+   "onscreen": [
+    {
+     "at": 9555,
+     "word": "steering",
+     "text": "STEER"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9555,
+     "word": "steering",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 140,
+   "start": 9578,
+   "end": 9600,
+   "text": "A touch of brake.",
+   "visual": "Brake bar nudges",
+   "onscreen": [
+    {
+     "at": 9592,
+     "word": "brake",
+     "text": "BRAKE"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9592,
+     "word": "brake",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 141,
+   "start": 9611,
+   "end": 9642,
+   "text": "You don't take the gap.",
+   "visual": "Gap closes",
+   "onscreen": [
+    {
+     "at": 9634,
+     "word": "gap",
+     "text": "GAP ✗"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9634,
+     "word": "gap",
+     "file": "whip"
+    }
+   ]
+  },
+  {
+   "i": 142,
+   "start": 9652,
+   "end": 9691,
+   "text": "Your car meets his car.",
+   "visual": "Your car meets his car",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 9667,
+     "word": "meets",
+     "file": "crash"
+    }
+   ]
+  },
+  {
+   "i": 143,
+   "start": 9700,
+   "end": 9726,
+   "text": "Metal on metal.",
+   "visual": "Spark lines",
+   "onscreen": [
+    {
+     "at": 9700,
+     "word": "metal",
+     "text": "METAL ON METAL"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9700,
+     "word": "metal",
+     "file": "rattle"
+    }
+   ]
+  },
+  {
+   "i": 144,
+   "start": 9736,
+   "end": 9799,
+   "text": "It stops one meter from the Marshall's boots.",
+   "visual": "Distance readout to the marshal",
+   "onscreen": [
+    {
+     "at": 9760,
+     "word": "meter",
+     "text": "1 M"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9760,
+     "word": "meter",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 145,
+   "start": 9829,
+   "end": 9872,
+   "text": "You finish the race in the gravel.",
+   "visual": "Car in the gravel",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 9861,
+     "word": "gravel",
+     "file": "slide"
+    }
+   ]
+  },
+  {
+   "i": 146,
+   "start": 9883,
+   "end": 9894,
+   "text": "Last.",
+   "visual": "Position board",
+   "onscreen": [
+    {
+     "at": 9883,
+     "word": "last",
+     "text": "P LAST"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9883,
+     "word": "last",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 147,
+   "start": 9907,
+   "end": 9978,
+   "text": "That night, the clip has three million views.",
+   "visual": "Phone: view counter climbs to 3,000,000",
+   "onscreen": [
+    {
+     "at": 9956,
+     "word": "million",
+     "text": "3,000,000 VIEWS"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 9930,
+     "word": "clip",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 148,
+   "start": 9988,
+   "end": 10028,
+   "text": "Nobody's talking about the winner.",
+   "visual": "Winner crossed out",
+   "onscreen": [
+    {
+     "at": 10020,
+     "word": "winner",
+     "text": "WINNER ✗"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 10020,
+     "word": "winner",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 149,
+   "start": 10036,
+   "end": 10156,
+   "text": "They're talking about the driver who saw it coming and turned the wrong way on purpose.",
+   "visual": "Headline types on",
+   "onscreen": [
+    {
+     "at": 10062,
+     "word": "driver",
+     "text": "THE DRIVER WHO TURNED THE WRONG WAY"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 10143,
+     "word": "purpose",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 150,
+   "start": 10175,
+   "end": 10233,
+   "text": "The next morning, you're back at the cafe.",
+   "visual": "Café redraws (callback)",
+   "onscreen": [
+    {
+     "at": 10187,
+     "word": "morning",
+     "text": "NEXT MORNING"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 10187,
+     "word": "morning",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 151,
+   "start": 10243,
+   "end": 10278,
+   "text": "Maya brings your flat white.",
+   "visual": "Maya brings the cup",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 10263,
+     "word": "flat",
+     "file": "clink"
+    }
+   ]
+  },
+  {
+   "i": 152,
+   "start": 10287,
+   "end": 10326,
+   "text": "Her elbow catches a glass.",
+   "visual": "Elbow catches a glass",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 10292,
+     "word": "elbow",
+     "file": "whoosh"
+    }
+   ]
+  },
+  {
+   "i": 153,
+   "start": 10336,
+   "end": 10367,
+   "text": "It tips off the counter.",
+   "visual": "Glass tips off the counter, fall trail",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 10340,
+     "word": "tips",
+     "file": "slide"
+    }
+   ]
+  },
+  {
+   "i": 154,
+   "start": 10375,
+   "end": 10395,
+   "text": "You don't move.",
+   "visual": "You, still (no orange)",
+   "onscreen": [
+    {
+     "at": 10388,
+     "word": "move",
+     "text": "HOLD"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 155,
+   "start": 10406,
+   "end": 10437,
+   "text": "She catches it herself.",
+   "visual": "Maya catches it; glass turns orange",
+   "onscreen": [
+    {
+     "at": 10411,
+     "word": "catches",
+     "text": "CAUGHT"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 10411,
+     "word": "catches",
+     "file": "clink"
+    }
+   ]
+  },
+  {
+   "i": 156,
+   "start": 10448,
+   "end": 10460,
+   "text": "Barely.",
+   "visual": "Label",
+   "onscreen": [
+    {
+     "at": 10448,
+     "word": "barely",
+     "text": "BARELY"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 10448,
+     "word": "barely",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 157,
+   "start": 10471,
+   "end": 10486,
+   "text": "She grins.",
+   "visual": "Maya grins",
+   "onscreen": [],
+   "sfx": []
+  },
+  {
+   "i": 158,
+   "start": 10498,
+   "end": 10525,
+   "text": "I've been practicing.",
+   "visual": "Her bubble",
+   "onscreen": [
+    {
+     "at": 10508,
+     "word": "practicing",
+     "text": "I'VE BEEN PRACTISING"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 10508,
+     "word": "practicing",
+     "file": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 159,
+   "start": 10538,
+   "end": 10600,
+   "text": "Turns out being fast was never the point.",
+   "visual": "Text types on",
+   "onscreen": [
+    {
+     "at": 10561,
+     "word": "fast",
+     "text": "BEING FAST"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 160,
+   "start": 10612,
+   "end": 10673,
+   "text": "Knowing what to do with the extra time was.",
+   "visual": "Text types on",
+   "onscreen": [
+    {
+     "at": 10612,
+     "word": "knowing",
+     "text": "KNOWING WHAT TO DO WITH THE EXTRA TIME"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 10652,
+     "word": "time",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 161,
+   "start": 10699,
+   "end": 10785,
+   "text": "In the car park, a gray car is waiting with its window down.",
+   "visual": "Car park: grey car outline, window down",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 10706,
+     "word": "car",
+     "file": "rev"
+    }
+   ]
+  },
+  {
+   "i": 162,
+   "start": 10794,
+   "end": 10845,
+   "text": "The woman inside doesn't smile.",
+   "visual": "Woman outline (sunglasses)",
+   "onscreen": [
+    {
+     "at": 10798,
+     "word": "woman",
+     "text": "UNKNOWN"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 163,
+   "start": 10860,
+   "end": 10968,
+   "text": "You were 0.02 seconds late on that last corner, she says.",
+   "visual": "Readout",
+   "onscreen": [
+    {
+     "at": 10881,
+     "word": "0.02",
+     "text": "+0.02 S LATE"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 10881,
+     "word": "0.02",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 164,
+   "start": 10980,
+   "end": 11001,
+   "text": "We can fix that.",
+   "visual": "Bubble",
+   "onscreen": [
+    {
+     "at": 10988,
+     "word": "fix",
+     "text": "WE CAN FIX THAT"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 10988,
+     "word": "fix",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 165,
+   "start": 11015,
+   "end": 11040,
+   "text": "Fix it for what?",
+   "visual": "Your bubble",
+   "onscreen": [
+    {
+     "at": 11015,
+     "word": "fix",
+     "text": "FIX IT FOR WHAT?"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "i": 166,
+   "start": 11051,
+   "end": 11145,
+   "text": "Next time she says the thing coming at you won't be a car",
+   "visual": "Her line types; a car icon crossed out",
+   "onscreen": [
+    {
+     "at": 11137,
+     "word": "car",
+     "text": "NOT A CAR"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 11137,
+     "word": "car",
+     "file": "timestop"
+    }
+   ]
+  },
+  {
+   "i": 167,
+   "start": 11156,
+   "end": 11186,
+   "text": "the door clicks open",
+   "visual": "Door opens",
+   "onscreen": [],
+   "sfx": [
+    {
+     "at": 11160,
+     "word": "door",
+     "file": "door"
+    }
+   ]
+  },
+  {
+   "i": 168,
+   "start": 11214,
+   "end": 11271,
+   "text": "So, is any of this real?",
+   "visual": "Big question card",
+   "onscreen": [
+    {
+     "at": 11263,
+     "word": "real",
+     "text": "IS ANY OF THIS REAL?"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 11214,
+     "word": "so",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 169,
+   "start": 11283,
+   "end": 11294,
+   "text": "Partly.",
+   "visual": "Answer",
+   "onscreen": [
+    {
+     "at": 11283,
+     "word": "partly",
+     "text": "PARTLY"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 11283,
+     "word": "partly",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 170,
+   "start": 11307,
+   "end": 11409,
+   "text": "Under a tenth of a second really is a false start in athletics.",
+   "visual": "Fact card 1",
+   "onscreen": [
+    {
+     "at": 11373,
+     "word": "false",
+     "text": "< 0.100 S = FALSE START · WORLD ATHLETICS"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 11373,
+     "word": "false",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 171,
+   "start": 11426,
+   "end": 11576,
+   "text": "Bolt really did react in 0.146 when he ran 9.58.",
+   "visual": "Fact card 2",
+   "onscreen": [
+    {
+     "at": 11426,
+     "word": "bolt",
+     "text": "BOLT · 9.58 · RT 0.146 · 2009"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 11478,
+     "word": "0.146",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 172,
+   "start": 11590,
+   "end": 11746,
+   "text": "And the fastest signals in your nerves really do travel at around 120 meters a second.",
+   "visual": "Fact card 3",
+   "onscreen": [
+    {
+     "at": 11709,
+     "word": "120",
+     "text": "NERVE SIGNALS ≈ 120 M/S"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 11709,
+     "word": "120",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 173,
+   "start": 11760,
+   "end": 11797,
+   "text": "The 10 times faster part?",
+   "visual": "Question",
+   "onscreen": [
+    {
+     "at": 11765,
+     "word": "10",
+     "text": "10× FASTER?"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 11765,
+     "word": "10",
+     "file": "tick"
+    }
+   ]
+  },
+  {
+   "i": 174,
+   "start": 11812,
+   "end": 11823,
+   "text": "Not yet.",
+   "visual": "Answer",
+   "onscreen": [
+    {
+     "at": 11812,
+     "word": "not",
+     "text": "NOT YET"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 11812,
+     "word": "not",
+     "file": "thump"
+    }
+   ]
+  },
+  {
+   "i": 175,
+   "start": 11841,
+   "end": 11980,
+   "text": "So tell me in the comments, would you have taken the gap and the trophy or turned the wheel?",
+   "visual": "Two choices split screen: GAP + TROPHY vs TURN THE WHEEL",
+   "onscreen": [
+    {
+     "at": 11909,
+     "word": "gap",
+     "text": "TAKE THE GAP"
+    },
+    {
+     "at": 11972,
+     "word": "wheel",
+     "text": "TURN THE WHEEL"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 11860,
+     "word": "comments",
+     "file": "switch"
+    }
+   ]
+  },
+  {
+   "i": 176,
+   "start": 11995,
+   "end": 12065,
+   "text": "And if you'd have turned the wheel too, subscribe.",
+   "visual": "Subscribe button draws and pulses",
+   "onscreen": [
+    {
+     "at": 12049,
+     "word": "subscribe",
+     "text": "SUBSCRIBE"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 12049,
+     "word": "subscribe",
+     "file": "ding"
+    }
+   ]
+  },
+  {
+   "i": 177,
+   "start": 12076,
+   "end": 12106,
+   "text": "Part two is coming.",
+   "visual": "PART 2 badge + end screen hold (4 s)",
+   "onscreen": [
+    {
+     "at": 12076,
+     "word": "part",
+     "text": "PART 2"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 12076,
+     "word": "part",
+     "file": "shimmer"
+    }
+   ]
+  }
+ ]
+}

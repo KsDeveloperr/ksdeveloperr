@@ -7,6 +7,9 @@ Official Remotion agent skills live in `.agents/skills/` (symlinked to `.claude/
 `remotion-best-practices` (always), `remotion-captions` (subtitles/word timing), `remotion-multimedia` (audio/video/images),
 `remotion-render`, `remotion-studio`, `remotion-create`, `remotion-elements`, `remotion-docs`.
 
+## Scripts
+When writing a video script, follow `script-rules.md` (hook, structure, sentence style, twist placement, ending).
+
 ## Commands
 - Studio (preview): `npm run dev` → http://localhost:3000
 - Render: `npx remotion render <CompositionId> out/<name>.mp4`

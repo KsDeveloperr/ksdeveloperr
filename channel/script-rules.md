@@ -83,6 +83,68 @@ Optional: before the CTA, a 20–40 second **"Is any of this real?"** section wi
 
 ---
 
+## 9. Visual style (what the film looks like)
+
+Drawn from watching the same three top videos frame by frame. These are the visual rules that go with the script rules above.
+
+- **Simple hero, rich world.** The hero is a flat stick figure (round black head, plain white face) with one signature coloured hoodie. Backgrounds are detailed and layered, with depth and soft rim lighting. The contrast keeps the eye on the hero.
+- **One colour = one identity.** The hero's hoodie colour never changes across a video or a series. Side characters get one prop or colour each (a scarf, glasses, a hairband, a coloured hoodie) so they read instantly with no names on screen.
+- **Mood palette per act.** Everyday scenes are warm (amber, dusk orange, soft purple). Danger, labs and the crisis go cold and dark (navy, charcoal, black) with one hot accent (red light, a laser, an alert). The ending returns to warm light.
+- **Mostly static camera.** Wide and medium shots that hold still, with slow push-ins on screens and documents. Movement comes from cuts, whip pans and motion trails, not from a roaming camera.
+- **Show the power as a visual device, not just narration.** Freeze-frames, slow motion with ripple rings, motion-blur ghost trails, glowing eyes, a brain icon lighting up. Pick one or two signature effects for your power and reuse them every time it fires.
+- **Every claim gets a picture.** When the narrator compares a normal person to "you", put it on screen: side-by-side bars, a magnifier inset, a split screen, a scoreboard, a ranked list with your row in red.
+
+## 10. On-screen text
+
+- **No burned-in subtitles.** Text on screen is information, not a transcript of the voiceover.
+- **Numbers live on screen.** Every measurable claim gets a small readout: a timer, a counter, a multiplier ("x10"), a score. Keep it small and in a corner (top right is the default) unless it is the beat's punchline.
+- **Prefer in-world text.** Put words on things that exist in the scene: a phone screen, a monitor, a door sign, a scoreboard, a document stamp, a news chyron, a badge. It feels like part of the story instead of an overlay.
+- **One type system.** Clean bold sans-serif for labels and titles, monospace for timers and live numbers. Never more than two fonts.
+- **Colour code it and keep the code fixed:**
+  - White: neutral labels, time cards ("3 DAYS EARLIER").
+  - Gold / yellow: stats, records, titles, the closing question.
+  - Green: success, max level, "safe".
+  - Red: warnings, danger, the hero's own row in a comparison.
+  - Light blue: technical labels (subject IDs, camera tags).
+- **Containers:** short labels sit in rounded dark pills; bigger data sits in dark rectangular cards. Both have soft drop shadows so they read on any background.
+- **Motion:** text pops in with a small scale bounce, slides in from the side, or fades. Counters tick up live. Nothing flies around for decoration.
+- **Big text only three times:** the title card, a key milestone (a final, an exam, a "victory"), and the closing question. Everything else stays small.
+- **Use text to pace time jumps.** "3 DAYS EARLIER", "TWO YEARS LATER", a calendar date: one clean line, top centre, fade in.
+
+## 11. The first seconds on screen
+
+- **0:00–0:05: the power already working, no setup.** One clear physical action in a normal place (a café, a desk, a street). The viewer understands the power before a word of explanation.
+- **Put a number on it immediately.** A small readout appears within the first 5–10 seconds (normal value, then yours popping in, in a different colour).
+- **Title card at 0:10–0:40.** After the cold-open demo, the title question appears big, centred, gold with a white edge or on a dark gradient. For a sequel, add a "PART 2" card under it.
+- **Sequel cold opens can flash forward.** Open on the most dangerous moment of the episode (a still, dark room, one spotlight, one threat), then cut to a "DAYS EARLIER" card. Slow cuts here (one shot for 10 seconds) make the moment feel heavy.
+- **Sound does half the hook:** one sharp, recognisable effect in the first 3 seconds (a buzz, a whiz, a clink), then a low tense bed under the title.
+
+## 12. Scene rhythm and cut rate
+
+- **Build in scenes of 20–60 seconds,** each with one location and one job (demo, explain, win, test, cost, crisis). A 7–9 minute video has 8–10 scenes.
+- **Act lengths seen in the top videos (as a share of runtime):** set-up and rules about 15%; everyday wins about 20%; bigger tests about 25%; the cost and the crisis about 25%; ending about 12–15%.
+- **Cut rate follows emotion:**
+  - Explaining, calm everyday moments: 2–4 shots per 10 seconds.
+  - Montages of wins: 5–6 shots per 10 seconds, hard cuts and whip pans.
+  - The action climax: 6–7 shots per 10 seconds.
+  - Loneliness, loss, the choice: drop to 1–3 shots per 10 seconds, let a frame hold.
+- **Silence before the choice.** At the twist, pull the music and most sound out for a beat. Then hit.
+- **Explain with cutaways.** When the science gets complex, cut to a diagram or schematic with callout labels for 5–15 seconds, then straight back into the scene.
+- **Music by act:** light ambient for everyday life, upbeat electronic for tests and montages, orchestral swell for the climax, slow piano for the cost and the ending.
+
+## 13. How the film ends on screen
+
+- **The last story shot is a quiet image of the hero's choice:** the hero with the people they protected, or the hero walking into the next mystery (a car door, a gate, a stranger).
+- **Then a dark end screen (last 10–20 seconds):**
+  - The closing question in large gold or white text, top or centre, tied to this video's dilemma.
+  - A small visual recap: icons of the powers or tests from the video, or a lineup of the main characters.
+  - A red Subscribe button that pulses, with bell and like icons.
+  - For a series: a "PART 2" / "PART 3?" badge pointing to the next video.
+- **Optional zoom-out:** pull back from the final scene into an abstract background (rings, stars, a glow) with the hero framed in the centre, then bring in the question.
+- **Keep end-screen space clear** in the last 20 seconds so YouTube's end-screen cards don't cover the question.
+
+---
+
 ## Pre-flight checklist
 
 - [ ] First line drops the viewer into a physical moment, with the power already working.
@@ -96,4 +158,10 @@ Optional: before the CTA, a 20–40 second **"Is any of this real?"** section wi
 - [ ] Sequel sting in the last 30 seconds.
 - [ ] CTA asks one specific question about this story's dilemma.
 - [ ] 1,100–1,300 words; most sentences under 10 words; second person and present tense throughout.
-- [ ] No lines borrowed from any existing video.
+- [ ] Hero has one fixed hoodie colour; each side character has one identifying prop.
+- [ ] A number appears on screen in the first 10 seconds; title card by 0:40.
+- [ ] Every comparison has a visual (bars, inset, scoreboard), and text follows the colour code.
+- [ ] No burned-in subtitles; big text used only for title, milestone and closing question.
+- [ ] Cut rate speeds up at the climax and slows down for the choice and the ending.
+- [ ] End screen: question, recap icons or lineup, pulsing Subscribe, next-part badge.
+- [ ] No lines, scenes or story beats borrowed from any existing video.

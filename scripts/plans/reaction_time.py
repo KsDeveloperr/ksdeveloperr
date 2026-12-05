@@ -289,7 +289,7 @@ def main():
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"fps": FPS, "scenes": scenes, "sentences": plan}, indent=1, ensure_ascii=False))
 
-    tc = lambda f: f"{f // FPS // 60}:{f // FPS % 60:02d}.{round(f % FPS / FPS * 10)}"
+    tc = lambda f: f"{f // FPS // 60}:{f // FPS % 60:02d}.{f % FPS * 10 // FPS}"
     md = ["# Plan: What If Your Reaction Time Was 10× Faster?", "",
           "Style: Midnight Light (CLAUDE.md). Every cue is timed to the start of its trigger word (whisperX). 30 fps.", ""]
     for sc in scenes:
